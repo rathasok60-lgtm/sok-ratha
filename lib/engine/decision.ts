@@ -64,17 +64,16 @@ export function makeDecision(
       weight: 6,
     });
   }
+if (data.adx >= 25) {
+  buy += 5;
+  sell += 5;
 
-  if (data.adx >= 25) {
-    buy += 5;
-    sell += 5;
-
-    reasons.push({
-      title: "Strong Trend",
-      passed: true,
-      weight: 5,
-    });
-  }
+  reasons.push({
+    title: "Strong Trend",
+    passed: true,
+    weight: 5,
+  });
+}
 
   const total = buy + sell;
 

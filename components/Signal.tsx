@@ -1,4 +1,4 @@
-import { getSignal } from "../lib/signal";
+import { getSignal } from "../lib/signal old";
 
 export default async function Signal() {
   const ai = await getSignal();
